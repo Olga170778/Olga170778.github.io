@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ольга создаёт фото- и видеопоздравления, открытки и визуальный контент для соцсетей.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="deployment-revision" content="2026-12-03-3">
+  <title>Ольга · Фото, видео и визуал для соцсетей</title>
+  <style>
+    :root {
+      --navy: #1e2052;
+      --plum: #662b7f;
+      --lilac: #be8cd6;
+      --coral: #f7766b;
+      --cream: #f6e1d3;
+      --paper: #fffaf7;
+      --muted: #574069;
+      --line: #e0c5d7;
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--navy); font-size: 1rem; line-height: 1.65; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--coral); outline-offset: 6px; }
+    .wrap { width: min(72rem, calc(100% - 3rem)); margin-inline: auto; }
+    .intro {
+      color: var(--paper);
+      background: radial-gradient(ellipse at 93% 48%, var(--plum), transparent 57%), var(--navy);
+    }
+    .masthead { color: var(--paper); background: var(--navy); }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding-block: 1.15rem; border-bottom: 1px solid color-mix(in srgb, var(--lilac) 45%, transparent); }
+    .wordmark { display: flex; align-items: center; gap: .7rem; text-decoration: none; font: 1.4rem Georgia, serif; }
+    nav { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; font-size: .95rem; }
+    nav a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: .48rem .88rem;
+      border: 1px solid color-mix(in srgb, var(--cream) 72%, transparent);
+      border-radius: 999px;
+      background: var(--coral);
+      color: var(--navy);
+      font-family: "Segoe UI", system-ui, sans-serif;
+      font-weight: 700;
+      letter-spacing: .015em;
+      line-height: 1;
+      text-decoration: none;
+      box-shadow: 0 6px 18px color-mix(in srgb, var(--coral) 35%, transparent);
+      transition: transform .2s ease, filter .2s ease, box-shadow .2s ease;
+    }
+    nav a:hover { transform: translateY(-2px); filter: brightness(1.08); box-shadow: 0 9px 24px color-mix(in srgb, var(--coral) 55%, transparent); }
+    .crop { position: relative; overflow: hidden; background: var(--navy); margin: 0; }
+    .crop img { position: absolute; display: block; width: var(--crop-width); max-width: none; left: var(--crop-left); top: var(--crop-top); height: auto; }
+    .mark { width: 3.25rem; flex: none; aspect-ratio: 418/283; border: 1px solid var(--lilac); border-radius: .3rem; --crop-width: 300%; --crop-left: -5.26%; --crop-top: -7.77%; }
+    .hero { display: grid; grid-template-columns: minmax(0, .68fr) minmax(0, 1.32fr); align-items: center; gap: clamp(1.5rem, 3.5vw, 3.25rem); padding-block: clamp(2.8rem, 7vw, 6rem); }
+    .hero-text { max-width: 30rem; }
+    h1, h2 { font-family: Georgia, serif; font-weight: 500; line-height: 1.08; margin: 0; }
+    h1 { font-size: clamp(2rem, 3.8vw, 3.3rem); letter-spacing: -.035em; }
+    h2 { font-size: clamp(2rem, 4vw, 3.4rem); letter-spacing: -.035em; }
+    .hero p { max-width: 32rem; margin: 1.25rem 0 1.6rem; color: var(--cream); }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: fit-content;
+      overflow: hidden;
+      position: relative;
+      isolation: isolate;
+      background: linear-gradient(110deg, var(--coral) 0 36%, #ffd36c 48%, #fff0a2 52%, var(--coral) 64% 100%);
+      background-size: 260% 100%;
+      color: var(--navy);
+      border: 1px solid color-mix(in srgb, var(--cream) 78%, transparent);
+      border-radius: .9rem;
+      padding: .82rem 1.35rem;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      font-weight: 700;
+      letter-spacing: .012em;
+      text-decoration: none;
+      box-shadow: 0 0 0 1px color-mix(in srgb, var(--coral) 55%, transparent), 0 10px 28px color-mix(in srgb, var(--coral) 62%, transparent);
+      animation: action-shimmer 3.2s linear infinite, action-glow 2.2s ease-in-out infinite;
+      transition: transform .2s ease, filter .2s ease;
+    }
+    .button:hover { transform: translateY(-2px) scale(1.025); filter: brightness(1.08); }
+    @keyframes action-shimmer {
+      from { background-position: 100% 0; }
+      to { background-position: -160% 0; }
+    }
+    @keyframes action-glow {
+      0%, 100% { box-shadow: 0 0 0 1px color-mix(in srgb, var(--coral) 55%, transparent), 0 8px 24px color-mix(in srgb, var(--coral) 48%, transparent); }
+      50% { box-shadow: 0 0 0 3px color-mix(in srgb, #ffd36c 42%, transparent), 0 12px 36px color-mix(in srgb, #ff9f63 78%, transparent); }
+    }
+    .cover { aspect-ratio: 1224/336; border: 1px solid var(--lilac); border-radius: .65rem; --crop-width: 102.5%; --crop-left: -1.23%; --crop-top: -100.3%; box-shadow: 0 20px 45px color-mix(in srgb, var(--navy) 68%, transparent); }
+    .content { padding-block: clamp(2.65rem, 6vw, 5.35rem); }
+    .section-heading { display: grid; gap: .8rem; margin-bottom: 1.55rem; }
+    .section-heading p { max-width: 46rem; margin: 0; color: var(--muted); }
+    .service-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.4rem; margin: 0; }
+    .service-list div { border-top: 1px solid var(--line); padding: 1.2rem 0 1.35rem; }
+    dt { font-size: 1.16rem; font-weight: 700; color: var(--plum); }
+    dd { margin: .28rem 0 0; }
+    .examples { background: var(--cream); }
+    .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem; }
+    .gallery .crop { aspect-ratio: 1.045; border-radius: .7rem; }
+    .festive { --crop-width: 308.1%; --crop-left: -3.93%; --crop-top: -176.42%; }
+    .beauty { --crop-width: 326.6%; --crop-left: -113.28%; --crop-top: -187.5%; }
+    .family { --crop-width: 307.35%; --crop-left: -203.67%; --crop-top: -176.2%; }
+    .order { background: linear-gradient(115deg, var(--navy), var(--plum)); color: var(--paper); }
+    .order .wrap { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 1.25rem 3rem; }
+    .order p { margin: 0; color: var(--cream); }
+    .order strong { color: var(--paper); }
+    .order-action { display: grid; justify-items: start; gap: 1.2rem; }
+    footer { padding-block: 1.15rem; font-size: .95rem; color: var(--muted); }
+    @media (max-width: 49rem) {
+      .hero { grid-template-columns: 1fr; }
+      .service-list { gap: 0 1.5rem; }
+    }
+    @media (max-width: 33rem) {
+      .wrap { width: calc(100% - 2rem); }
+      header { column-gap: 1rem; }
+      nav { gap: .35rem .7rem; justify-content: flex-end; }
+      .service-list, .order .wrap { grid-template-columns: 1fr; }
+      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+      .gallery .festive { grid-column: 1 / -1; }
+      .gallery .crop { border-radius: .35rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body id="start">
+  <div class="masthead">
+    <header class="wrap">
+      <a class="wordmark" href="#start">
+        <span class="crop mark" aria-hidden="true"><img data-brand-board alt=""></span>
+        Ольга
+      </a>
+      <nav aria-label="Разделы страницы">
+        <a href="#services">Услуги</a>
+        <a href="#examples">Примеры</a>
+        <a href="#order">Заказ</a>
+      </nav>
+    </header>
+  </div>
+  <main>
+    <div class="intro">
+      <div class="hero wrap">
+        <div class="hero-text">
+          <h1>Фото, видео и визуал для соцсетей</h1>
+          <p>Я Ольга. Делаю поздравления, оформляю публикации и помогаю блогерам вести соцсети.</p>
+          <a href="https://vk.com/id1136096906" class="button" target="_blank" rel="noopener noreferrer">Обсудить заказ</a>
+        </div>
+        <figure class="crop cover">
+          <img data-brand-board alt="Фирменная обложка Ольги «Режиссёр ярких впечатлений»" fetchpriority="high">
+        </figure>
+      </div>
+    </div>
+  <section class="content wrap" id="services">
+    <div class="section-heading">
+      <h2>Что можно заказать</h2>
+    </div>
+    <dl class="service-list">
+      <div><dt>Фото и открытки</dt><dd>Обработка фотографий, фотопоздравления и открытки для конкретного человека и повода.</dd></div>
+      <div><dt>Видео</dt><dd>Видеопоздравления, монтаж роликов для публикаций и обучающие мультфильмы.</dd></div>
+      <div><dt>Визуал для соцсетей</dt><dd>Фотографии, видео и оформление публикаций для вашего проекта.</dd></div>
+      <div><dt>Ведение соцсетей</dt><dd>Регулярная помощь блогерам с контентом. Объём работы обсуждаем под задачи вашей страницы.</dd></div>
+    </dl>
+  </section>
+  <section class="content examples" id="examples">
+    <div class="wrap">
+      <div class="section-heading">
+        <h2>Как выглядит мой визуал</h2>
+        <p>Покажу сильные стороны вашего проекта в визуале. Ниже три примера оформления рубрик моего сообщества. Во ВКонтакте рассказываю, как создаю такие работы.</p>
+      </div>
+      <div class="gallery">
+        <figure class="crop festive"><img data-brand-board alt="Рубрика «Праздники»: подарки, цветы и свечи" loading="lazy"></figure>
+        <figure class="crop beauty"><img data-brand-board alt="Рубрика «Красота»: лавандовая косметика и тёплый свет" loading="lazy"></figure>
+        <figure class="crop family"><img data-brand-board alt="Рубрика «Идеи для семьи»: домашний уголок с гирляндами" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+  <section class="content order" id="order">
+    <div class="wrap">
+      <h2>Расскажите, что хотите сделать</h2>
+      <div class="order-action">
+        <p><strong>Напишите мне ВКонтакте.</strong> Расскажите, для кого или для какой страницы нужна работа, что хотите получить и к какой дате. Если есть фотографии, видео или пример по стилю, приложите их к сообщению.</p>
+        <a href="https://vk.com/id1136096906" class="button" target="_blank" rel="noopener noreferrer">Написать ВКонтакте</a>
+      </div>
+    </div>
+  </section>
+  </main>
+  <footer class="wrap">Ольга · Режиссёр ярких впечатлений</footer>
+  <template id="brand-source"><img src="assets/brand-board-vk.png" alt=""></template>
+  <script>
+    const brandSource = document.getElementById("brand-source").content.querySelector("img").getAttribute("src");
+    document.querySelectorAll("img[data-brand-board]").forEach(image => { image.src = brandSource; });
+  </script>
+</body>
+</html>
