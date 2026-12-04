@@ -1,201 +1,496 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ольга создаёт фото- и видеопоздравления, открытки и визуальный контент для соцсетей.">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="deployment-revision" content="2026-12-03-3">
-  <title>Ольга · Фото, видео и визуал для соцсетей</title>
-  <style>
-    :root {
-      --navy: #1e2052;
-      --plum: #662b7f;
-      --lilac: #be8cd6;
-      --coral: #f7766b;
-      --cream: #f6e1d3;
-      --paper: #fffaf7;
-      --muted: #574069;
-      --line: #e0c5d7;
-      color-scheme: light;
-      font-family: system-ui, sans-serif;
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Фото- и видеоподарки из ваших фотографий — Ольга</title>
+<meta name="description" content="Личные открытки, видеопоздравления и фотоальбомы из ваших фотографий для близких и важных событий.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Фото- и видеоподарки из ваших фотографий — Ольга">
+<meta property="og:description" content="Фото- и видеоподарки из ваших фотографий для близких">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ольга Кобзарь",
+  "jobTitle": "Создаёт фото, видео и визуальный контент для соцсетей",
+  "description": "Делает фото- и видеопоздравления, открытки и обучающие мультфильмы. Помогает блогерам с визуальным контентом и ведением соцсетей. Показывает процесс работы на своих примерах во ВКонтакте.",
+  "sameAs": [
+    "https://vk.com/id1136096906"
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=MuseoModerno:wght@400;600;700&family=Poppins:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+:root {
+  --шрифт-заголовков: MuseoModerno, system-ui, sans-serif;
+  --шрифт-текста: Poppins, -apple-system, 'Segoe UI', sans-serif;
+  --цвет-фон: #FFFAF7;  --цвет-фон-2: #F6E1D3;  --цвет-фон-карточки: #FFFAF7;
+  --цвет-текст: #1E2052;  --цвет-текст-мягкий: #574069;  --цвет-текст-тихий: #816D88;
+  --цвет-акцент: #662B7F;  --цвет-акцент-тёмный: #9255AC;  --цвет-акцент-яркий: #BE8CD6;  --цвет-на-акценте: #FFFAF7;
+  --цвет-акцент-глубже: #7A3E93;  --цвет-акцент-маркер: #85489E;
+  --цвет-линия: #E0C5D7;
+  --цвет-тёмный-фон: #1E2052;  --цвет-тёмный-фон-2: #662B7F;  --цвет-тёмный-текст: #FFFAF7;
+  --цвет-тёмный-фон-3: #3B2464;  --цвет-тёмный-фон-4: #1E2052;
+  --цвет-тёплый: #F7766B;  --цвет-тёплый-мягкий: #F6E1D3;
+  --цвет-стекло: color-mix(in srgb, #1E2052 86%, transparent);
+  --тень: 0 12px 34px color-mix(in srgb, #1E2052 6%, transparent);
+  --тень-чип: 0 10px 30px color-mix(in srgb, #1E2052 12%, transparent);
+  --тень-глубокая: 0 24px 60px color-mix(in srgb, #1E2052 35%, transparent);
+  --тень-спутник: 0 30px 60px color-mix(in srgb, #1E2052 70%, transparent);
+  --тень-плиты: 0 40px 100px color-mix(in srgb, #1E2052 70%, transparent);
+  --кегль-h1: 33px;  --кегль-h2: clamp(28px, 4.5vw, 44px);
+  --кегль-текст: clamp(16px, 1vw, 17px);  --кегль-лид: clamp(17px, 1.1vw, 18px);
+  --кегль-мелкий: 14px;  --кегль-кикер: clamp(14px, 1.1vw, 15px);
+  --кегль-цифра: 30px;  --разрядка-кикера: .03em;
+  --отступ-секции: clamp(40px, 6vw, 72px);  --отступ-блока: clamp(14px, 2vw, 24px);
+  --отступ-секции-тихо: clamp(32px, 4.7vw, 56px);  --отступ-секции-громко: clamp(46px, 7vw, 84px);
+  --ширина: 1120px;  --ширина-колонки: 560px;  --радиус: 18px;  --радиус-малый: 9px;
+  --радиус-карточки: 20px;  --радиус-плитки: 24px;  --радиус-телефон: 46px;  --кнопка-радиус: 14px;
+  --радиус-модуля: 16px;  --нить: 2px;
+  --плавность: cubic-bezier(.2, .7, .2, 1);  --длительность: .25s;
+  --цвет-тёплый-тёмный: #E11D0C;
+}
+@media (min-width: 900px) {
+  :root { --кегль-h1: clamp(44px, 4vw, 58px); }
+}
+:root, .светлый { --цвет-кнопки: #662B7F; --цвет-на-кнопке: #FFFAF7; --цвет-кнопки-навёл: var(--цвет-акцент-тёмный); }
+.тёмный { --цвет-кнопки: #BE8CD6; --цвет-на-кнопке: #1E2052; --цвет-кнопки-навёл: #CFAAE1; }
+
+</style>
+<script>
+(function () {
+  var ЭТАЛОН = 0.535;                  // очко Open Sans — текстовой гарнитуры утверждённых макетов
+  var ПОТОЛОК = 1.2, МЁРТВАЯ = 0.02;   // выше потолка расползается раскладка; ближе к единице не трогаем вовсе
+  var КОМПЬЮТЕР = "(min-width: 900px)";
+  var ТОКЕНЫ = ["--кегль-текст", "--кегль-лид", "--кегль-мелкий", "--кегль-кикер"];
+  var корень = document.documentElement;
+  var холст = document.createElement("canvas").getContext("2d");
+  var ждём = 0;
+
+  function мера(буква) { var м = холст.measureText(буква); return (м && м.actualBoundingBoxAscent) || 0; }
+
+  function применить() {
+    ждём = 0;
+    if (!холст) { return; }
+
+    for (var i = 0; i < ТОКЕНЫ.length; i++) { корень.style.removeProperty(ТОКЕНЫ[i]); }
+    var стиль = getComputedStyle(корень), стек = стиль.getPropertyValue("--шрифт-текста").trim();
+    if (!стек) { return; }
+    холст.font = "400 100px " + стек;
+
+    var очко = Math.max(мера("х"), мера("x")) / 100;
+    if (!(очко > 0)) { return; }
+    var k = Math.round(Math.min(ПОТОЛОК, Math.max(1, ЭТАЛОН / очко)) * 1000) / 1000;
+    if (k - 1 < МЁРТВАЯ || !matchMedia(КОМПЬЮТЕР).matches) { k = 1; }
+    корень.setAttribute("data-очко", очко.toFixed(3));      // чтобы проверка могла сказать числа вслух
+    корень.setAttribute("data-поправка", k.toFixed(3));
+    if (k === 1) { return; }
+    for (i = 0; i < ТОКЕНЫ.length; i++) {
+      var было = стиль.getPropertyValue(ТОКЕНЫ[i]).trim();
+      if (было) { корень.style.setProperty(ТОКЕНЫ[i], "calc((" + было + ") * " + k + ")"); }
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: var(--paper); color: var(--navy); font-size: 1rem; line-height: 1.65; }
-    a { color: inherit; }
-    a:focus-visible { outline: 3px solid var(--coral); outline-offset: 6px; }
-    .wrap { width: min(72rem, calc(100% - 3rem)); margin-inline: auto; }
-    .intro {
-      color: var(--paper);
-      background: radial-gradient(ellipse at 93% 48%, var(--plum), transparent 57%), var(--navy);
-    }
-    .masthead { color: var(--paper); background: var(--navy); }
-    header { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding-block: 1.15rem; border-bottom: 1px solid color-mix(in srgb, var(--lilac) 45%, transparent); }
-    .wordmark { display: flex; align-items: center; gap: .7rem; text-decoration: none; font: 1.4rem Georgia, serif; }
-    nav { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; font-size: .95rem; }
-    nav a {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: .48rem .88rem;
-      border: 1px solid color-mix(in srgb, var(--cream) 72%, transparent);
-      border-radius: 999px;
-      background: var(--coral);
-      color: var(--navy);
-      font-family: "Segoe UI", system-ui, sans-serif;
-      font-weight: 700;
-      letter-spacing: .015em;
-      line-height: 1;
-      text-decoration: none;
-      box-shadow: 0 6px 18px color-mix(in srgb, var(--coral) 35%, transparent);
-      transition: transform .2s ease, filter .2s ease, box-shadow .2s ease;
-    }
-    nav a:hover { transform: translateY(-2px); filter: brightness(1.08); box-shadow: 0 9px 24px color-mix(in srgb, var(--coral) 55%, transparent); }
-    .crop { position: relative; overflow: hidden; background: var(--navy); margin: 0; }
-    .crop img { position: absolute; display: block; width: var(--crop-width); max-width: none; left: var(--crop-left); top: var(--crop-top); height: auto; }
-    .mark { width: 3.25rem; flex: none; aspect-ratio: 418/283; border: 1px solid var(--lilac); border-radius: .3rem; --crop-width: 300%; --crop-left: -5.26%; --crop-top: -7.77%; }
-    .hero { display: grid; grid-template-columns: minmax(0, .68fr) minmax(0, 1.32fr); align-items: center; gap: clamp(1.5rem, 3.5vw, 3.25rem); padding-block: clamp(2.8rem, 7vw, 6rem); }
-    .hero-text { max-width: 30rem; }
-    h1, h2 { font-family: Georgia, serif; font-weight: 500; line-height: 1.08; margin: 0; }
-    h1 { font-size: clamp(2rem, 3.8vw, 3.3rem); letter-spacing: -.035em; }
-    h2 { font-size: clamp(2rem, 4vw, 3.4rem); letter-spacing: -.035em; }
-    .hero p { max-width: 32rem; margin: 1.25rem 0 1.6rem; color: var(--cream); }
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: fit-content;
-      overflow: hidden;
-      position: relative;
-      isolation: isolate;
-      background: linear-gradient(110deg, var(--coral) 0 36%, #ffd36c 48%, #fff0a2 52%, var(--coral) 64% 100%);
-      background-size: 260% 100%;
-      color: var(--navy);
-      border: 1px solid color-mix(in srgb, var(--cream) 78%, transparent);
-      border-radius: .9rem;
-      padding: .82rem 1.35rem;
-      font-family: "Segoe UI", system-ui, sans-serif;
-      font-weight: 700;
-      letter-spacing: .012em;
-      text-decoration: none;
-      box-shadow: 0 0 0 1px color-mix(in srgb, var(--coral) 55%, transparent), 0 10px 28px color-mix(in srgb, var(--coral) 62%, transparent);
-      animation: action-shimmer 3.2s linear infinite, action-glow 2.2s ease-in-out infinite;
-      transition: transform .2s ease, filter .2s ease;
-    }
-    .button:hover { transform: translateY(-2px) scale(1.025); filter: brightness(1.08); }
-    @keyframes action-shimmer {
-      from { background-position: 100% 0; }
-      to { background-position: -160% 0; }
-    }
-    @keyframes action-glow {
-      0%, 100% { box-shadow: 0 0 0 1px color-mix(in srgb, var(--coral) 55%, transparent), 0 8px 24px color-mix(in srgb, var(--coral) 48%, transparent); }
-      50% { box-shadow: 0 0 0 3px color-mix(in srgb, #ffd36c 42%, transparent), 0 12px 36px color-mix(in srgb, #ff9f63 78%, transparent); }
-    }
-    .cover { aspect-ratio: 1224/336; border: 1px solid var(--lilac); border-radius: .65rem; --crop-width: 102.5%; --crop-left: -1.23%; --crop-top: -100.3%; box-shadow: 0 20px 45px color-mix(in srgb, var(--navy) 68%, transparent); }
-    .content { padding-block: clamp(2.65rem, 6vw, 5.35rem); }
-    .section-heading { display: grid; gap: .8rem; margin-bottom: 1.55rem; }
-    .section-heading p { max-width: 46rem; margin: 0; color: var(--muted); }
-    .service-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.4rem; margin: 0; }
-    .service-list div { border-top: 1px solid var(--line); padding: 1.2rem 0 1.35rem; }
-    dt { font-size: 1.16rem; font-weight: 700; color: var(--plum); }
-    dd { margin: .28rem 0 0; }
-    .examples { background: var(--cream); }
-    .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem; }
-    .gallery .crop { aspect-ratio: 1.045; border-radius: .7rem; }
-    .festive { --crop-width: 308.1%; --crop-left: -3.93%; --crop-top: -176.42%; }
-    .beauty { --crop-width: 326.6%; --crop-left: -113.28%; --crop-top: -187.5%; }
-    .family { --crop-width: 307.35%; --crop-left: -203.67%; --crop-top: -176.2%; }
-    .order { background: linear-gradient(115deg, var(--navy), var(--plum)); color: var(--paper); }
-    .order .wrap { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 1.25rem 3rem; }
-    .order p { margin: 0; color: var(--cream); }
-    .order strong { color: var(--paper); }
-    .order-action { display: grid; justify-items: start; gap: 1.2rem; }
-    footer { padding-block: 1.15rem; font-size: .95rem; color: var(--muted); }
-    @media (max-width: 49rem) {
-      .hero { grid-template-columns: 1fr; }
-      .service-list { gap: 0 1.5rem; }
-    }
-    @media (max-width: 33rem) {
-      .wrap { width: calc(100% - 2rem); }
-      header { column-gap: 1rem; }
-      nav { gap: .35rem .7rem; justify-content: flex-end; }
-      .service-list, .order .wrap { grid-template-columns: 1fr; }
-      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
-      .gallery .festive { grid-column: 1 / -1; }
-      .gallery .crop { border-radius: .35rem; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-    }
-  </style>
+  }
+
+  применить();
+
+  if (document.fonts && document.fonts.ready) { document.fonts.ready.then(применить); }
+
+  addEventListener("resize", function () { ждём = ждём || requestAnimationFrame(применить); });
+})();
+</script>
 </head>
-<body id="start">
-  <div class="masthead">
-    <header class="wrap">
-      <a class="wordmark" href="#start">
-        <span class="crop mark" aria-hidden="true"><img data-brand-board alt=""></span>
-        Ольга
-      </a>
-      <nav aria-label="Разделы страницы">
-        <a href="#services">Услуги</a>
-        <a href="#examples">Примеры</a>
-        <a href="#order">Заказ</a>
-      </nav>
-    </header>
+<body class="с-липкой-кнопкой">
+<section class="блок блок--первый-экран первый-экран--афиша-с-экраном тёмный фон--сетка" id="экран-01" data-тип="первый-экран" data-схема="афиша-с-экраном" data-ключ-макета="тёмная" data-картинка="мокап"><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-фон)"></div>
+  <header class="шапка">
+    <a class="шапка__лого" href="#экран-01">Ольга · Режиссёр ярких впечатлений</a>
+    <span class="шапка__лиц"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6L12 3z"/>
+</svg><span><span class="полн">Связь и заказ во ВКонтакте</span><span class="кратко">Заказ во ВКонтакте</span></span></span>
+  </header>
+  <div class="блок__внутри">
+    <div class="первый-экран__текст">
+      <p class="кикер кикер--пилюля"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M13 2L4 14h7l-1 8 9-12h-7z"/>
+</svg>Фото, видео и открытки</p>
+      <h1>Поздравления из ваших фотографий<span class="делитель">—</span> <span class="хвост">для близких и важных <em class="акцент">событий</em></span></h1>
+      <p class="лид">Создам открытку, видеопоздравление или фотоальбом для конкретного человека и повода</p>
+      <div class="первый-экран__действие"><a class="кнопка кнопка--главная" href="https://vk.com/id1136096906">Обсудить заказ во ВКонтакте</a></div>
+      <p class="мелкий первый-экран__доверие"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6L12 3z"/>
+</svg> Расскажите, что хотите получить и к какой дате</p>
+    </div>
+    <figure class="картинка картинка--мокап первый-экран__картинка">
+      <div class="окно">
+        <div class="окно__бар"><i></i><i></i><i></i><span class="окно__адрес">Личные фото- и видеоподарки</span></div>
+        <img src="img/brand-board-olga.jpg" alt="Личная бренд-доска с фотографией и примерами направлений" data-лицо="да" fetchpriority="high">
+        <div class="рамка-телефона__подпись"><span>Из ваших фотографий</span><span class="шкала"><i></i></span></div>
+      </div>
+      <span class="бейдж картинка__бейдж парит"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="3" y="4" width="18" height="16" rx="2"/>
+  <circle cx="8" cy="9" r="1.5"/>
+  <path d="M21 16l-5-5-8 8"/>
+</svg><b>Открытки</b></span>
+      <span class="бейдж картинка__бейдж парит парит--2"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="3" y="6" width="13" height="12" rx="2"/>
+  <path d="M16 10l5-3v10l-5-3z"/>
+</svg><b>Видео</b> · Фотоальбомы</span>
+    </figure>
   </div>
-  <main>
-    <div class="intro">
-      <div class="hero wrap">
-        <div class="hero-text">
-          <h1>Фото, видео и визуал для соцсетей</h1>
-          <p>Я Ольга. Делаю поздравления, оформляю публикации и помогаю блогерам вести соцсети.</p>
-          <a href="https://vk.com/id1136096906" class="button" target="_blank" rel="noopener noreferrer">Обсудить заказ</a>
-        </div>
-        <figure class="crop cover">
-          <img data-brand-board alt="Фирменная обложка Ольги «Режиссёр ярких впечатлений»" fetchpriority="high">
-        </figure>
+  <div class="бегущая-строка" aria-hidden="true"><div class="бегущая-строка__лента"><span>Открытки</span><span>Видеопоздравления</span><span>Фотоальбомы</span><span>Открытки</span><span>Видеопоздравления</span><span>Фотоальбомы</span></div></div>
+</section>
+<style>
+#экран-01 .кнопка{background:var(--цвет-акцент-яркий);color:var(--цвет-тёмный-фон);border-color:color-mix(in srgb,var(--цвет-акцент-яркий) 70%,white);box-shadow:0 10px 28px color-mix(in srgb,var(--цвет-акцент-яркий) 32%,transparent)}
+#экран-01 .акцент{color:inherit}
+#экран-01 .делитель{display:inline-block;margin-left:.22em}
+#экран-01 .картинка--мокап .бейдж.картинка__бейдж{position:absolute;z-index:5;left:auto;right:clamp(.75rem,2vw,1.25rem);margin:0;animation:none;transform:none}
+#экран-01 .картинка--мокап .бейдж.картинка__бейдж:nth-of-type(1){top:1rem;left:auto;right:clamp(.75rem,2vw,1.25rem)}
+#экран-01 .картинка--мокап .бейдж.картинка__бейдж:nth-of-type(2){top:4.4rem;right:clamp(.75rem,2vw,1.25rem);bottom:auto}
+</style>
+<section class="блок блок--что-получите светлый" id="экран-02" data-тип="что-получите"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон)"></div><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон-2, var(--цвет-тёмный-фон))"></div>
+  <div class="блок__внутри">
+    <div class="секция__шапка">
+      <p class="кикер">Для ваших важных событий</p>
+      <h2>Фото и видео подарок для ваших близких и друзей</h2>
+      <p class="лид секция__лид">Формат выбираем по вашим фотографиям, поводу и тому, как вы хотите вручить подарок</p>
+    </div>
+    <div class="поводы секция__тело">
+      <article class="карточка повод">
+        <span class="повод__икон"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>
+</svg></span>
+        <h3>Личное поздравление</h3>
+        <p>Открытка с фотографией и словами для конкретного человека.</p>
+      </article>
+      <article class="карточка повод">
+        <span class="повод__икон"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="3" y="6" width="13" height="12" rx="2"/>
+  <path d="M16 10l5-3v10l-5-3z"/>
+</svg></span>
+        <h3>Праздничный показ</h3>
+        <p>Видеопоздравление из фотографий и ваших материалов.</p>
+      </article>
+      <article class="карточка повод">
+        <span class="повод__икон"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/>
+</svg></span>
+        <h3>Семейная память</h3>
+        <p>Фотоальбом, в котором снимки складываются в одну историю.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<style>
+#экран-02 .поводы{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--отступ-блока)}
+#экран-02 .повод{padding:clamp(24px,3vw,38px);min-height:250px;display:flex;flex-direction:column;justify-content:flex-end;background:var(--цвет-фон-карточки);color:var(--цвет-текст)}
+#экран-02 .повод__икон{width:56px;height:56px;display:grid;place-items:center;border-radius:18px;background:var(--цвет-тёплый-мягкий);color:var(--цвет-акцент);margin-bottom:auto}
+#экран-02 .повод__икон svg{width:28px;height:28px}
+#экран-02 h3{font-size:clamp(22px,2.2vw,30px);margin:28px 0 10px}
+#экран-02 .повод p{margin:0;color:var(--цвет-текст-мягкий)}
+@media(max-width:800px){#экран-02 .поводы{grid-template-columns:1fr}#экран-02 .повод{min-height:210px}}
+</style>
+<section class="блок блок--решение блок--текстура тёмный второй" id="экран-03" data-тип="решение"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-фон)"></div><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-фон)"></div>
+  <span class="сетка-текстура" aria-hidden="true"></span>
+  <div class="блок__внутри">
+    <div class="секция__шапка">
+      <p class="кикер">Результат вашего заказа</p>
+      <h2>Ваши фотографии складываются в личный подарок</h2>
+      <p class="лид секция__лид">Открытка, видеопоздравление или фотоальбом будут оформлены под человека, повод и ваши пожелания</p>
+    </div>
+    <div class="результат секция__тело">
+      <figure class="результат__фото фото"><img src="img/brand-board-olga.jpg" alt="Коллаж из личных материалов и направлений работы" loading="lazy" decoding="async"></figure>
+      <div class="результат__карточки">
+        <article class="карточка карточка--стекло"><b>Личный замысел</b><p>Оформление для конкретного человека и события.</p></article>
+        <article class="карточка карточка--стекло"><b>Ваши материалы</b><p>Фотографии, видео и пожелания остаются основой работы.</p></article>
+        <article class="карточка карточка--стекло"><b>Выбранный формат</b><p>Открытка, видеопоздравление или фотоальбом.</p></article>
+        <article class="карточка карточка--стекло"><b>Готовая история</b><p>Материалы собраны в одну законченную работу.</p></article>
       </div>
     </div>
-  <section class="content wrap" id="services">
-    <div class="section-heading">
-      <h2>Что можно заказать</h2>
+    <div class="врезка"><b>Что можно прислать</b><p>Фотографии, видео и пример по стилю, если он у вас есть.</p></div>
+  </div>
+</section>
+<style>
+#экран-03 .результат{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:var(--отступ-блока);align-items:stretch}
+#экран-03 .кикер{color:var(--цвет-тёплый-мягкий)}
+#экран-03 .результат__фото{margin:0;border-radius:var(--радиус-плитки);overflow:hidden;min-height:520px}
+#экран-03 .результат__фото img{width:100%;height:100%;object-fit:cover}
+#экран-03 .результат__карточки{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--отступ-блока)}
+#экран-03 .результат__карточки article{padding:clamp(22px,2.7vw,34px);display:flex;flex-direction:column;justify-content:flex-end}
+#экран-03 .результат__карточки b{font-size:clamp(20px,2vw,27px)}
+#экран-03 .результат__карточки p{margin:10px 0 0}
+@media(max-width:800px){#экран-03 .результат{grid-template-columns:1fr}#экран-03 .результат__фото{min-height:360px}#экран-03 .результат__карточки{grid-template-columns:1fr}}
+</style>
+<section class="блок блок--программа светлый" id="экран-04" data-тип="программа"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон-2, var(--цвет-тёмный-фон))"></div><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон)"></div>
+  <div class="блок__внутри">
+    <div class="секция__шапка">
+      <p class="кикер">От идеи до готовой работы</p>
+      <h2>Четыре шага от сообщения до готового подарка</h2>
+      <p class="лид секция__лид">Всё начинается с короткого рассказа о человеке, поводе и желаемой дате</p>
     </div>
-    <dl class="service-list">
-      <div><dt>Фото и открытки</dt><dd>Обработка фотографий, фотопоздравления и открытки для конкретного человека и повода.</dd></div>
-      <div><dt>Видео</dt><dd>Видеопоздравления, монтаж роликов для публикаций и обучающие мультфильмы.</dd></div>
-      <div><dt>Визуал для соцсетей</dt><dd>Фотографии, видео и оформление публикаций для вашего проекта.</dd></div>
-      <div><dt>Ведение соцсетей</dt><dd>Регулярная помощь блогерам с контентом. Объём работы обсуждаем под задачи вашей страницы.</dd></div>
-    </dl>
-  </section>
-  <section class="content examples" id="examples">
-    <div class="wrap">
-      <div class="section-heading">
-        <h2>Как выглядит мой визуал</h2>
-        <p>Покажу сильные стороны вашего проекта в визуале. Ниже три примера оформления рубрик моего сообщества. Во ВКонтакте рассказываю, как создаю такие работы.</p>
+    <ol class="путь секция__тело">
+      <li><span>1</span><div><b>Сообщение во ВКонтакте</b><p>Расскажите, для кого нужна работа, какой повод и к какой дате.</p></div></li>
+      <li><span>2</span><div><b>Исходные материалы</b><p>Пришлите фотографии, видео и пример по стилю, если он есть.</p></div></li>
+      <li><span>3</span><div><b>Выбор формата</b><p>Определяем, нужна открытка, видеопоздравление или фотоальбом.</p></div></li>
+      <li><span>4</span><div><b>Готовая работа</b><p>Получаете результат в выбранном формате.</p></div></li>
+    </ol>
+    <div class="путь__низ">
+      <p>Основой остаются ваши фотографии, пожелания и история человека, которого вы поздравляете.</p>
+      <a class="кнопка кнопка--главная" href="https://vk.com/id1136096906">Обсудить заказ во ВКонтакте</a>
+    </div>
+  </div>
+</section>
+<style>
+#экран-04 .путь{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--отступ-блока);counter-reset:none}
+#экран-04 .путь li{padding:clamp(22px,2.5vw,32px);border:1px solid var(--цвет-линия);border-radius:var(--радиус-карточки);background:var(--цвет-фон-карточки);color:var(--цвет-текст)}
+#экран-04 .путь li>span{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--цвет-тёплый);color:var(--цвет-тёмный-текст);font-weight:800;margin-bottom:28px}
+#экран-04 .путь b{font-size:clamp(19px,1.6vw,24px)}
+#экран-04 .путь p{color:var(--цвет-текст-мягкий);margin:10px 0 0}
+#экран-04 .путь__низ{margin-top:var(--отступ-блока);padding:clamp(24px,3vw,38px);border-radius:var(--радиус-плитки);background:var(--цвет-тёмный-фон);color:var(--цвет-тёмный-текст);display:flex;gap:24px;align-items:center;justify-content:space-between}
+#экран-04 .путь__низ p{max-width:620px;margin:0}
+#экран-04 .путь__низ .кнопка{background:var(--цвет-акцент-яркий);color:var(--цвет-тёмный-фон);border-color:color-mix(in srgb,var(--цвет-акцент-яркий) 70%,white)}
+@media(max-width:900px){#экран-04 .путь{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){#экран-04 .путь{grid-template-columns:1fr}#экран-04 .путь__низ{align-items:stretch;flex-direction:column}}
+</style>
+<section class="блок блок--услуги-и-цены тёмный" id="экран-05" data-тип="услуги-и-цены"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-фон)"></div><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон-2, var(--цвет-тёмный-фон))"></div>
+  <div class="блок__внутри">
+    <div class="секция__шапка">
+      <p class="кикер">Три формата заказа</p>
+      <h2>Что входит в каждый формат подарка</h2>
+      <p class="лид секция__лид">Основой каждого формата остаются ваши фотографии, материалы и пожелания</p>
+    </div>
+    <div class="форматы секция__тело">
+      <article class="формат формат--коралл">
+        <span class="формат__икон"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="3" y="4" width="18" height="16" rx="2"/>
+  <circle cx="8" cy="9" r="1.5"/>
+  <path d="M21 16l-5-5-8 8"/>
+</svg></span>
+        <h3>Фото и открытка</h3>
+        <p>Обработка фотографии и оформление личного поздравления.</p>
+        <ul><li>Фотография</li><li>Поздравительный текст</li><li>Оформление под повод</li></ul>
+      </article>
+      <article class="формат формат--фиолет">
+        <span class="формат__икон"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="3" y="6" width="13" height="12" rx="2"/>
+  <path d="M16 10l5-3v10l-5-3z"/>
+</svg></span>
+        <h3>Видеопоздравление</h3>
+        <p>Монтаж фотографий, видео и других материалов в один ролик.</p>
+        <ul><li>Фотографии и видео</li><li>Монтаж в одну историю</li><li>Готовый ролик</li></ul>
+      </article>
+      <article class="формат формат--синий">
+        <span class="формат__икон"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/>
+</svg></span>
+        <h3>Фотоальбом</h3>
+        <p>Оформление фотографий в последовательную памятную историю.</p>
+        <ul><li>Подбор снимков</li><li>Последовательность</li><li>Оформленные страницы</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+<style>
+#экран-05 .форматы{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--отступ-блока)}
+#экран-05 .формат{padding:clamp(24px,3vw,40px);border-radius:var(--радиус-плитки);min-height:460px;display:flex;flex-direction:column;box-shadow:var(--тень)}
+#экран-05 .формат--коралл{background:linear-gradient(150deg,var(--цвет-тёплый-мягкий),var(--цвет-фон-карточки));color:var(--цвет-текст)}
+#экран-05 .формат--коралл h3,#экран-05 .формат--коралл p,#экран-05 .формат--коралл li{color:var(--цвет-текст)}
+#экран-05 .формат--фиолет{background:linear-gradient(150deg,var(--цвет-акцент),var(--цвет-тёмный-фон-2));color:var(--цвет-тёмный-текст)}
+#экран-05 .формат--синий{background:linear-gradient(150deg,var(--цвет-тёмный-фон),var(--цвет-тёмный-фон-3));color:var(--цвет-тёмный-текст)}
+#экран-05 .формат__икон{width:58px;height:58px;display:grid;place-items:center;border-radius:18px;background:color-mix(in srgb,currentColor 12%,transparent)}
+#экран-05 .формат__икон svg{width:30px;height:30px}
+#экран-05 h3{font-size:clamp(22px,1.9vw,29px);margin:42px 0 12px;overflow-wrap:normal;word-break:normal}
+#экран-05 .формат p{margin:0 0 26px;opacity:.82}
+#экран-05 .формат ul{margin:auto 0 0;padding:0;list-style:none;display:grid;gap:12px}
+#экран-05 .формат li{padding-top:12px;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent)}
+@media(max-width:850px){#экран-05 .форматы{grid-template-columns:1fr}#экран-05 .формат{min-height:360px}}
+</style>
+<section class="блок блок--работы блок--текстура тёмный второй" id="экран-06" data-тип="работы"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон)"></div><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон)"></div>
+  <span class="сетка-текстура" aria-hidden="true"></span>
+  <div class="блок__внутри">
+    <div class="секция__шапка">
+      <p class="кикер">Демонстрационные примеры</p>
+      <h2>Посмотрите, какими могут быть личные подарки</h2>
+      <p class="лид секция__лид">Это демонстрационные образцы из личных материалов Ольги, а не выполненные заказы клиентов</p>
+    </div>
+    <div class="примеры секция__тело">
+      <article class="пример">
+        <div class="пример__кадр пример__кадр--1"><img src="img/brand-board-olga.jpg" alt="Демонстрационный образец оформления открытки" loading="lazy" decoding="async"></div>
+        <span class="тег">Демонстрационный пример</span>
+        <h3>Открытка</h3>
+        <p>Фотография и поздравительный текст в одном оформлении.</p>
+      </article>
+      <article class="пример">
+        <div class="пример__кадр пример__кадр--2"><img src="img/brand-board-olga.jpg" alt="Демонстрационный кадр видеопоздравления" loading="lazy" decoding="async"></div>
+        <span class="тег">Демонстрационный пример</span>
+        <h3>Видеопоздравление</h3>
+        <p>Фотографии и материалы, собранные в короткую историю.</p>
+      </article>
+      <article class="пример">
+        <div class="пример__кадр пример__кадр--3"><img src="img/brand-board-olga.jpg" alt="Демонстрационный образец семейного фотоальбома" loading="lazy" decoding="async"></div>
+        <span class="тег">Демонстрационный пример</span>
+        <h3>Фотоальбом</h3>
+        <p>Снимки, объединённые в последовательную памятную историю.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<style>
+#экран-06 .примеры{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--отступ-блока)}
+#экран-06 .кикер{color:var(--цвет-тёплый-мягкий)}
+#экран-06 .пример{min-width:0}
+#экран-06 .пример__кадр{height:420px;border-radius:var(--радиус-плитки);overflow:hidden;background:var(--цвет-фон-2);box-shadow:var(--тень-глубокая)}
+#экран-06 .пример__кадр img{width:100%;height:100%;object-fit:cover;transform:scale(1.34)}
+#экран-06 .пример__кадр--1 img{object-position:22% 68%}
+#экран-06 .пример__кадр--2 img{object-position:51% 57%}
+#экран-06 .пример__кадр--3 img{object-position:80% 68%}
+#экран-06 .пример .тег{display:inline-block;margin-top:18px}
+#экран-06 .пример h3{font-size:clamp(24px,2.2vw,32px);margin:16px 0 8px}
+#экран-06 .пример p{margin:0;opacity:.8}
+@media(max-width:850px){#экран-06 .примеры{grid-template-columns:1fr}#экран-06 .пример__кадр{height:360px}}
+</style>
+<section class="блок блок--условия тёмный" id="экран-07" data-тип="условия"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон-2, var(--цвет-тёмный-фон))"></div><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон-2, var(--цвет-тёмный-фон))"></div>
+  <div class="блок__внутри">
+    <div class="стоимость">
+      <div class="стоимость__текст">
+        <p class="кикер">Стоимость заказа</p>
+        <h2>Стоимость назову после обсуждения вашей идеи</h2>
+        <p class="лид">Напишите, что хотите получить, для кого и к какой дате нужна работа</p>
+        <div><a class="кнопка кнопка--главная" href="https://vk.com/id1136096906">Узнать стоимость во ВКонтакте</a></div>
+        <p class="мелкий">Стоимость согласовываем до начала работы.</p>
       </div>
-      <div class="gallery">
-        <figure class="crop festive"><img data-brand-board alt="Рубрика «Праздники»: подарки, цветы и свечи" loading="lazy"></figure>
-        <figure class="crop beauty"><img data-brand-board alt="Рубрика «Красота»: лавандовая косметика и тёплый свет" loading="lazy"></figure>
-        <figure class="crop family"><img data-brand-board alt="Рубрика «Идеи для семьи»: домашний уголок с гирляндами" loading="lazy"></figure>
+      <div class="стоимость__карточки">
+        <article class="карточка"><b>Фото и открытка</b><p>Расскажите о человеке, поводе и желаемом оформлении.</p></article>
+        <article class="карточка"><b>Видеопоздравление</b><p>Пришлите материалы и опишите, каким хотите видеть ролик.</p></article>
+        <article class="карточка"><b>Фотоальбом</b><p>Расскажите, какие фотографии и историю хотите объединить.</p></article>
       </div>
     </div>
-  </section>
-  <section class="content order" id="order">
-    <div class="wrap">
-      <h2>Расскажите, что хотите сделать</h2>
-      <div class="order-action">
-        <p><strong>Напишите мне ВКонтакте.</strong> Расскажите, для кого или для какой страницы нужна работа, что хотите получить и к какой дате. Если есть фотографии, видео или пример по стилю, приложите их к сообщению.</p>
-        <a href="https://vk.com/id1136096906" class="button" target="_blank" rel="noopener noreferrer">Написать ВКонтакте</a>
-      </div>
+  </div>
+</section>
+<style>
+#экран-07 .стоимость{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(36px,7vw,100px);align-items:center}
+#экран-07 .стоимость__текст h2{margin-bottom:20px}
+#экран-07 .стоимость__текст .лид{margin-bottom:30px}
+#экран-07 .стоимость__текст .мелкий{margin-top:14px}
+#экран-07 .стоимость__карточки{display:grid;gap:14px}
+#экран-07 .стоимость__карточки article{padding:clamp(22px,2.4vw,32px);border-left:5px solid var(--цвет-тёплый);background:var(--цвет-фон-карточки);color:var(--цвет-текст)}
+#экран-07 .стоимость__карточки b{font-size:clamp(20px,2vw,26px)}
+#экран-07 .стоимость__карточки p{margin:8px 0 0;color:var(--цвет-текст-мягкий)}
+@media(max-width:800px){#экран-07 .стоимость{grid-template-columns:1fr}}
+</style>
+<section class="блок блок--вопросы-ответы блок--текстура тёмный второй" id="экран-08" data-тип="вопросы-ответы"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон)"></div><div class="стык стык--низ" aria-hidden="true" style="--стык-сосед: var(--цвет-фон)"></div>
+  <span class="сетка-текстура" aria-hidden="true"></span>
+  <div class="блок__внутри">
+    <div class="секция__шапка">
+      <p class="кикер">Перед заказом</p>
+      <h2>Коротко о заказе и материалах</h2>
+      <p class="лид секция__лид">Если вашего вопроса здесь нет, задайте его Ольге во ВКонтакте</p>
     </div>
-  </section>
-  </main>
-  <footer class="wrap">Ольга · Режиссёр ярких впечатлений</footer>
-  <template id="brand-source"><img src="assets/brand-board-vk.png" alt=""></template>
-  <script>
-    const brandSource = document.getElementById("brand-source").content.querySelector("img").getAttribute("src");
-    document.querySelectorAll("img[data-brand-board]").forEach(image => { image.src = brandSource; });
-  </script>
+    <div class="вопросы-сетка секция__тело">
+      <div class="вопросы">
+        <details class="вопрос" open>
+          <summary class="вопрос__шапка"><span>Что написать сначала?</span><svg class="вопрос__шеврон" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="вопрос__тело">Для кого нужен подарок, какой повод и к какой дате нужна работа.</div>
+        </details>
+        <details class="вопрос">
+          <summary class="вопрос__шапка"><span>Какие материалы приложить?</span><svg class="вопрос__шеврон" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="вопрос__тело">Фотографии, видео и пример по стилю, если они уже есть.</div>
+        </details>
+        <details class="вопрос">
+          <summary class="вопрос__шапка"><span>Что делать, если формат не выбран?</span><svg class="вопрос__шеврон" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="вопрос__тело">Расскажите свою идею, чтобы обсудить подходящий вариант.</div>
+        </details>
+        <details class="вопрос">
+          <summary class="вопрос__шапка"><span>Как узнать стоимость?</span><svg class="вопрос__шеврон" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="вопрос__тело">Отправьте описание и материалы. Стоимость обсуждается до начала работы.</div>
+        </details>
+        <details class="вопрос">
+          <summary class="вопрос__шапка"><span>Где проходит общение?</span><svg class="вопрос__шеврон" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <div class="вопрос__тело">В сообщениях страницы Ольги во ВКонтакте.</div>
+        </details>
+      </div>
+      <aside class="вопрос-карточка">
+        <span class="вопрос-карточка__икон"><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 5h16v11H9l-5 4z"/>
+</svg></span>
+        <b>Остался вопрос?</b>
+        <p>Напишите Ольге и коротко расскажите, что хотите сделать.</p>
+        <a class="кнопка кнопка--главная" href="https://vk.com/id1136096906">Задать вопрос во ВКонтакте</a>
+      </aside>
+    </div>
+  </div>
+</section>
+<style>
+#экран-08 .кикер{color:var(--цвет-тёплый-мягкий)}
+</style>
+<section class="блок блок--финал светлый фон--пятна" id="экран-09" data-тип="финал"><div class="стык стык--верх" aria-hidden="true" style="--стык-сосед: var(--цвет-тёмный-фон-2, var(--цвет-тёмный-фон))"></div>
+  <div class="блок__внутри">
+    <div class="финал-сетка">
+      <div class="финал-сетка__текст">
+        <p class="кикер">Начнём с вашей идеи</p>
+        <h2>Расскажите, кого и с каким поводом хотите поздравить</h2>
+        <p class="лид">Напишите во ВКонтакте и приложите фотографии или видео, если они уже готовы</p>
+        <ul class="финал-список">
+          <li><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="9"/>
+  <path d="M8 12.5l2.5 2.5L16 9.5"/>
+</svg> Кого хотите поздравить</li>
+          <li><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="9"/>
+  <path d="M8 12.5l2.5 2.5L16 9.5"/>
+</svg> Какой формат вам ближе</li>
+          <li><svg class="иконка" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="9"/>
+  <path d="M8 12.5l2.5 2.5L16 9.5"/>
+</svg> К какой дате нужна работа</li>
+        </ul>
+        <div><a class="кнопка кнопка--главная" href="https://vk.com/id1136096906">Написать Ольге во ВКонтакте</a></div>
+        <p class="мелкий">Переписка и передача материалов проходят во ВКонтакте.</p>
+      </div>
+      <figure class="финал-сетка__фото"><img src="img/brand-board-olga.jpg" alt="Личная фотография и направления работы Ольги" loading="lazy" decoding="async"></figure>
+    </div>
+    <footer class="подвал-сайта">
+      <span>Ольга Кобзарь · создание фото- и видеоподарков</span>
+      <a href="https://vk.com/id1136096906" rel="noopener noreferrer">Связь во ВКонтакте</a>
+    </footer>
+  </div>
+</section>
+<style>
+#экран-09 .финал-сетка{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);gap:clamp(32px,6vw,84px);align-items:center}
+#экран-09 .финал-сетка__текст .лид{max-width:680px}
+#экран-09 .финал-список{list-style:none;padding:0;margin:28px 0;display:grid;gap:13px}
+#экран-09 .финал-список li{display:flex;align-items:center;gap:11px}
+#экран-09 .финал-список svg{width:22px;height:22px;color:var(--цвет-тёплый);flex:0 0 auto}
+#экран-09 .финал-сетка__текст .мелкий{margin-top:14px}
+#экран-09 .финал-сетка__фото{margin:0;border-radius:var(--радиус-плитки);overflow:hidden;box-shadow:var(--тень-плиты);transform:rotate(1.5deg)}
+#экран-09 .финал-сетка__фото img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+#экран-09 .подвал-сайта{margin-top:clamp(52px,8vw,100px);padding-top:24px;border-top:1px solid color-mix(in srgb,currentColor 24%,transparent);display:flex;justify-content:space-between;gap:18px;font-size:14px}
+#экран-09 .подвал-сайта a{color:inherit}
+@media(max-width:800px){#экран-09 .финал-сетка{grid-template-columns:1fr}#экран-09 .финал-сетка__фото{order:-1;max-width:520px}#экран-09 .подвал-сайта{flex-direction:column}}
+</style>
+<div class="липкая-кнопка липкая-кнопка--тёмная"><a class="кнопка кнопка--главная" href="https://vk.com/id1136096906">Обсудить заказ во ВКонтакте</a></div>
+<script>
+(function () {
+  var СПИТ = "главная-на-виду";                       // класс на body; правило сна — в стилях
+  var кнопка = document.querySelector(".первый-экран__действие .кнопка--главная");
+  if (!кнопка || !window.IntersectionObserver) { return; }
+
+  function пометить(на_виду) { document.body.classList.toggle(СПИТ, !!на_виду); }
+
+  var б = кнопка.getBoundingClientRect();
+  пометить(б.bottom > 0 && б.top < (window.innerHeight || 0));
+
+  requestAnimationFrame(function () {
+    requestAnimationFrame(function () { document.body.classList.add("панель-с-переходом"); });
+  });
+
+  new IntersectionObserver(function (записи) {
+    пометить(записи[записи.length - 1].isIntersecting);
+  }, { threshold: 0 }).observe(кнопка);
+})();
+</script>
 </body>
 </html>
