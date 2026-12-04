@@ -440,7 +440,10 @@
     </div>
     <footer class="подвал-сайта">
       <span>Ольга Кобзарь · создание фото- и видеоподарков</span>
-      <a href="https://vk.me/id1136096906" rel="noopener noreferrer">Связь во ВКонтакте</a>
+      <nav class="подвал-сайта__ссылки" aria-label="Связь во ВКонтакте">
+        <a href="https://vk.me/id1136096906" rel="noopener noreferrer">Написать</a>
+        <a href="https://vk.com/id1136096906" rel="me noopener noreferrer">Страница во ВКонтакте</a>
+      </nav>
     </footer>
   </div>
 </section>
@@ -455,6 +458,7 @@
 #экран-09 .финал-сетка__фото img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
 #экран-09 .подвал-сайта{margin-top:clamp(52px,8vw,100px);padding-top:24px;border-top:1px solid color-mix(in srgb,currentColor 24%,transparent);display:flex;justify-content:space-between;gap:18px;font-size:14px}
 #экран-09 .подвал-сайта a{color:inherit}
+#экран-09 .подвал-сайта__ссылки{display:flex;gap:18px;flex-wrap:wrap}
 @media(max-width:800px){#экран-09 .финал-сетка{grid-template-columns:1fr}#экран-09 .финал-сетка__фото{order:-1;max-width:520px}#экран-09 .подвал-сайта{flex-direction:column}}
 </style>
 </body>
